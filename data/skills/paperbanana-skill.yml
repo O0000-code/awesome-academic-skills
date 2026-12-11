@@ -27,9 +27,9 @@ security:
 validate_claim: Ask Claude to use this skill to produce a described figure, then verify
   it renders at publication quality and matches the request.
 subcategory: Method & concept diagrams
-stargazers_count: 60
-updated_at: '2026-11-02'
+stargazers_count: 66
+updated_at: '2026-12-09'
 archived: false
 current_release:
-  tag: v4.5.0
-  published_at: '2026-08-12'
+  tag: v4.6.0
+  published_at: '2026-12-09'
