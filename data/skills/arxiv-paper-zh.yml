@@ -1,8 +1,8 @@
 name: arxiv-paper-zh
 slug: arxiv-paper-zh
-source_url: https://github.com/zeya-labs/arxiv-paper-zh
-author: zeya-labs
-author_url: https://github.com/zeya-labs
+source_url: https://github.com/imAlpaCat/arxiv-paper-zh
+author: imAlpaCat
+author_url: https://github.com/imAlpaCat
 license: MIT
 category: Reading, Summarization & Q&A
 lifecycle_stage: reading
@@ -28,7 +28,7 @@ security:
 validate_claim: Ask Claude to use this skill to summarize or answer questions about
   a specific paper, then verify each claim is grounded in the source text.
 subcategory: Paper translation
-stargazers_count: 8
+stargazers_count: 7
 updated_at: '2026-04-30'
 archived: false
 current_release:

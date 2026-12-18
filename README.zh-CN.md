@@ -16,9 +16,9 @@
 按技能在研究流程中的位置来组织；每个条目都标注许可证，以及它会做什么（联网、hook）。
 <br/>
 
-![Skills](https://img.shields.io/badge/skills-222-000?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-220-000?style=flat-square)
 ![Categories](https://img.shields.io/badge/categories-14-000?style=flat-square)
-![Updated](https://img.shields.io/badge/updated-2026.11.03-000?style=flat-square)
+![Updated](https://img.shields.io/badge/updated-2026.12.18-000?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC0--1.0-000?style=flat-square)
 
 </div>
@@ -116,7 +116,7 @@
 
 - `Suite` [dailypaper-skills](https://github.com/huangkiki/dailypaper-skills) - 作者 [huangkiki](https://github.com/huangkiki) · `Apache-2.0` · `net`.<br>由 Agent Skills 搭建的每日读论文流水线：arXiv 检索、PDF 解析、要点抽取、Zotero 同步，外加结构化笔记与每日摘要。整体连贯且受欢迎；文档以中文为主，非中日韩用户更多需依赖代码本身。
 - `Suite` [scholar-skill](https://github.com/eesjgong/scholar-skill) - 作者 [eesjgong](https://github.com/eesjgong) · `MIT` · `net`.<br>以 Obsidian 为中心的学术阅读套件：深读论文，并借助反思式提示将其链接进一个不断演进的个人知识库。如果你常驻 Obsidian，这是个不错的选择；它做的是阅读与整理，而非发现论文。
-- [benchmark-research-skill](https://github.com/eternalwavee/benchmark-research-skill) - 作者 [eternalwavee](https://github.com/eternalwavee) · `MIT` · `net`.<br>从论文中提取 benchmark、数据集、指标与 baseline，或调研哪些 benchmark 契合某个研究方向；优先用 arXiv 源、配 Obsidian 笔记。使用未加限定的 Bash(*) 白名单——shell 权限范围很宽。
+- [benchmark-research-skill](https://github.com/HengtaoWu/benchmark-research-skill) - 作者 [HengtaoWu](https://github.com/HengtaoWu) · `MIT` · `net`.<br>从论文中提取 benchmark、数据集、指标与 baseline，或调研哪些 benchmark 契合某个研究方向；优先用 arXiv 源、配 Obsidian 笔记。使用未加限定的 Bash(*) 白名单——shell 权限范围很宽。
 - `Plugin` [claude-paper](https://github.com/alaliqing/claude-paper) - 作者 [alaliqing](https://github.com/alaliqing) · `MIT` · `net` `hooks`.<br>一个论文研读 plugin，把 PDF 或 arXiv 链接变成学习环境：解析文本、自适应摘要/问答、可运行的代码示例，以及一个 KaTeX 网页阅读器。功能丰富但偏重（依赖 Node/Nuxt/poppler）；使用了未加限定的 Bash 白名单。
 - [deeppapernote](https://github.com/917dhj/deeppapernote) - 作者 [917dhj](https://github.com/917dhj) · `MIT` · `net`.<br>深读单篇论文，产出高质量、结构化的 Obsidian 风格研究笔记（论断、方法、要点），可在 Claude Code/Codex/Cursor 间通用。很适合搭建笔记库；一次只读一篇，不面向语料级规模。
 - [paper-analyst](https://github.com/flyer-li/paper-analyst) - 作者 [flyer-li](https://github.com/flyer-li) · `MIT`.<br>以五种深度模式分析论文（从快速浏览到带图表的汇报），配有防幻觉的来源标注，并针对论文类型做相应的方法提取。擅长结构化阅读/摘要；为单个 skill，自身不接入外部数据源。
@@ -133,7 +133,7 @@
 
 #### 论文翻译
 
-- [arxiv-paper-zh](https://github.com/zeya-labs/arxiv-paper-zh) - 作者 [zeya-labs](https://github.com/zeya-labs) · `MIT` · `net`.<br>将 arXiv 的 LaTeX 论文翻译成中文，并保留格式——公式、图表与引用——可从 arXiv ID 或本地源文件读取。这种保留格式的方式优于纯文本翻译；适用范围较窄（仅限 arXiv LaTeX、英译中）。
+- [arxiv-paper-zh](https://github.com/imAlpaCat/arxiv-paper-zh) - 作者 [imAlpaCat](https://github.com/imAlpaCat) · `MIT` · `net`.<br>将 arXiv 的 LaTeX 论文翻译成中文，并保留格式——公式、图表与引用——可从 arXiv ID 或本地源文件读取。这种保留格式的方式优于纯文本翻译；适用范围较窄（仅限 arXiv LaTeX、英译中）。
 
 #### 学习与衍生材料
 
@@ -227,7 +227,6 @@
 - `Suite` [paperorchestra](https://github.com/ar9av/paperorchestra) - 作者 [ar9av](https://github.com/ar9av) · `NOASSERTION` · `net`.<br>一个可移植的 skill 包，实现 Google 的 PaperOrchestra：把 agent 的实验日志转化为“想法+日志”输入，再经由提纲→写作→精修→绘图、配合 autorater 产出一篇 LaTeX 论文。最适合你已有实验数据的情形，而非以文献为起点。
 - `Suite` [paperspine](https://github.com/wubing2023/paperspine) - 作者 [wubing2023](https://github.com/wubing2023) · `MIT` · `net`.<br>十个技能的学术写作套件，覆盖文献发现、文献综合、论点构建、稿件修订、引用、配图、审稿回复与投稿。端到端覆盖扎实，中英双语；偏重编排。
 - [paper-orchestra-for-claude-code](https://github.com/sunjongos/paper-orchestra-for-claude-code) - 作者 [sunjongos](https://github.com/sunjongos) · `MIT` · `net`.<br>一条野心十足的 12-agent 韩英双语 SCI 论文流水线，但其 SKILL.md 充斥"超越一切"式夸大宣传——阅读时需多留个心眼。
-- [paper-writing-skill](https://github.com/snl-ucsb/paper-writing-skill) - 作者 [snl-ucsb](https://github.com/snl-ucsb) · `MIT`.<br>将某 systems 实验室久经实战的论文写作方法论（从头脑风暴到精炼压缩）编码成形，配有修辞策略模板与配图综合指南。在 CS/systems 类会议上最为见长；其鲜明的风格未必适用于所有领域。
 - [trivium](https://github.com/MetaQiu/Trivium) - 作者 [MetaQiu](https://github.com/MetaQiu) · `MIT` · `net`.<br>让 Claude、Codex、Gemini 三方共识起草每个段落，赌三模型认可的文字也能让 LLM 审稿人满意——需同时装好三个 CLI。
 
 #### LaTeX 与排版一体化写作
@@ -363,34 +362,34 @@
 
 | 套件                                                                                            |     ★ | 技能数 | 最适合                                                                                                                                                | 运行            |
 | --------------------------------------------------------------------------------------------- | ----: | --: | -------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)             | 55.1k |   — | 一条专为对抗 AI 编造而设计、刻意拒绝代笔的人在环路流水线；非商业许可证                                                                                                              | `net` `hooks` |
-| [academic-research-skills-codex](https://github.com/imbad0202/academic-research-skills-codex) |   14k |   — | Codex 原生的学术研究 Skill 集：深度调研、论文起草、稿件评审、从研究到成文的流水线、引用与学术诚信核查。端到端覆盖面广；但以一整个巨型 skill 的形式打包内置（审查时需相应留意）；采用非商用 license                                    | `net` `hooks` |
-| [AcademicForge](https://github.com/HughYau/AcademicForge)                                     |  2.6k |   7 | 一个方便的网页安装器，把七套现成的学术 skill 打包装入——但本质是转手打包他人的成果，而非自有产出                                                                                               | `net`         |
-| [AI Research Skills (Orchestra)](https://github.com/Orchestra-Research/AI-Research-SKILLs)    | 14.2k |  98 | 一套 98 个 skill 的课程体系，专攻机器学习研究偏工程的那一半，带 agent 从想法走到训练好的模型——不涉及湿实验                                                                                    | `net`         |
-| [anthropics/life-sciences](https://github.com/anthropics/life-sciences)                       |   639 |   — | Anthropic 官方的生命科学 marketplace——一份经甄选的约 20 项合作方数据集成目录，而非 skill 合集                                                                                   | `net`         |
-| [aut_sci_write](https://github.com/shzhao27208/aut_sci_write)                                 |   215 |   — | 一个覆盖研究全生命周期的模块化 skill 集：跨 arXiv/PubMed/Web of Science 文献检索、PDF 与图表提取、综述/meta 分析写作、Zotero 同步以及幻灯片制作。覆盖面广、采用率高；属于“样样都能做”的大而全 skill 集，而非某一环节做到最好的专精工具 | `net`         |
-| [claude-academic-research](https://github.com/mronkko/claude-academic-research)               |    28 |   — | 由教授打造、覆盖研究全生命周期的套件：PRISMA 综述、同行评议、稿件修订、实证完整性的统计核查，以及由 Zotero/MCP 锚定、拒绝幻觉引用的参考文献。严谨性强；需要配置 Zotero+MCP                                               | `net`         |
-| [claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar)                               |    6k |  47 | 面向 CS/AI 研究者的工作台，带一道以证据为门槛的 Claim Promotion Gate；独有自带的 PreToolUse 安全防护 hook                                                                        | `net` `hooks` |
-| [claude-scientific-writer](https://github.com/k-dense-ai/claude-scientific-writer)            |  2.6k |   — | 一个包含 27 个 skill 的科学写作 skill 集：文献综述、引用管理、同行评审、图表、海报、幻灯片以及稿件起草。是此处最受欢迎、覆盖面最广的一个，但样样通而无一精；且附带了一个未限定权限范围的 Bash                                         | `net`         |
-| [codex-paper-skills](https://github.com/moonlarry/codex-paper-skills)                         |   180 |   — | 面向 Codex/Claude 的论文套件（27 个 skill），覆盖写作链路、图表、实验与论点的一致性、引用审计、证明核查与反驳，并采用证据优先的 agent 协议。覆盖面很广；缺少 LICENSE 是它的主要短板                                      | `net`         |
-| [flonat-research](https://github.com/flonat/flonat-research)                                  |   149 |   — | 面向博士研究者的基础设施：50 个 skill，外加 agent、hook 与规则，用于参考文献校验、LaTeX 健康检查、实验与因果设计，以及可复现的项目搭建。端到端能力很强；附带 hook 和一个未限定范围的 Bash                                    | `net` `hooks` |
-| [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills)           |  3.4k |  37 | Google DeepMind 官方套件，把 agent 接入真实的生物数据——范围窄于结构生物学与基因组学，但权威                                                                                         | `net`         |
-| [mgmt-paper-skills](https://github.com/haonanalex/mgmt-paper-skills)                          |   131 |   — | 管理学研究工作台：从选题到评审的全流程，含 SPSS/Stata/Python 分析、因果方法（DiD/RDD/IV/SC/PSM）、质性编码与期刊图表规范（UTD24）。在经济/管理领域很深；偏向中文数据，需要一个统计 MCP                                 | `net`         |
-| [nature-skills](https://github.com/Yuan1z0825/nature-skills)                                  |   52k |   9 | 一个精炼的九 skill 套件，最强在 Nature 风格的行文与配图，最弱在作为数据工具集                                                                                                     | `net`         |
-| [open-scholar-skill](https://github.com/joshzyj/open-scholar-skill)                           |   184 |   — | 面向顶刊的社会科学论文套件：分析能力可产出可直接发表的回归表格/图（NHANES/IPUMS/GSS）、文献综合、因果设计、引用。端到端覆盖面广；非商业许可，且带一处自引导向                                                            | `net`         |
-| [papercash](https://github.com/jesseovo/papercash)                                            |   159 |   — | 面向中国学生、覆盖 8 个免费来源（S2、arXiv、Crossref、PubMed、CNKI、万方、百度/Google Scholar）的端到端论文工作流：检索、综述、润色、查重预检、降 AI 率、GB/T 7714 参考文献。覆盖广，但每个环节都偏浅                    | `net` `hooks` |
-| [posit-dev/skills](https://github.com/posit-dev/skills)                                       |   552 |   — | 出自 RStudio 团队的 Posit 官方 R / Quarto / tidyverse skill——当分析建立在 R 而非 Python 上时的首选                                                                     | —             |
-| [q-skills](https://github.com/tyrealq/q-skills)                                               |   109 |   — | 面向实证研究、含 12 个 skill 的学术工具箱：文献综述、R 与 Stata 分析、可复现研究脚手架、问卷设计、基金申请书写作、同行评议与参考文献。对定量社会科学很强；重广度而非深度                                                     | —             |
-| [research-agora](https://github.com/rpatrik96/research-agora)                                 |    17 |   — | 面向 ML 研究者的套件，覆盖文献检索、论文写作、引用核验、实验追踪、LaTeX 自动化、基准测试与同行评审。实验追踪与基准测试这一切入点是它的长处；覆盖面广也意味着各项深度只属中等                                                        | `net` `hooks` |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills)             | 61.1k |   — | 一条专为对抗 AI 编造而设计、刻意拒绝代笔的人在环路流水线；非商业许可证                                                                                                              | `net` `hooks` |
+| [academic-research-skills-codex](https://github.com/imbad0202/academic-research-skills-codex) | 15.9k |   — | Codex 原生的学术研究 Skill 集：深度调研、论文起草、稿件评审、从研究到成文的流水线、引用与学术诚信核查。端到端覆盖面广；但以一整个巨型 skill 的形式打包内置（审查时需相应留意）；采用非商用 license                                    | `net` `hooks` |
+| [AcademicForge](https://github.com/HughYau/AcademicForge)                                     |  2.7k |   7 | 一个方便的网页安装器，把七套现成的学术 skill 打包装入——但本质是转手打包他人的成果，而非自有产出                                                                                               | `net`         |
+| [AI Research Skills (Orchestra)](https://github.com/Orchestra-Research/AI-Research-SKILLs)    | 15.3k |  98 | 一套 98 个 skill 的课程体系，专攻机器学习研究偏工程的那一半，带 agent 从想法走到训练好的模型——不涉及湿实验                                                                                    | `net`         |
+| [anthropics/life-sciences](https://github.com/anthropics/life-sciences)                       |   685 |   — | Anthropic 官方的生命科学 marketplace——一份经甄选的约 20 项合作方数据集成目录，而非 skill 合集                                                                                   | `net`         |
+| [aut_sci_write](https://github.com/shzhao27208/aut_sci_write)                                 |   310 |   — | 一个覆盖研究全生命周期的模块化 skill 集：跨 arXiv/PubMed/Web of Science 文献检索、PDF 与图表提取、综述/meta 分析写作、Zotero 同步以及幻灯片制作。覆盖面广、采用率高；属于“样样都能做”的大而全 skill 集，而非某一环节做到最好的专精工具 | `net`         |
+| [claude-academic-research](https://github.com/mronkko/claude-academic-research)               |    38 |   — | 由教授打造、覆盖研究全生命周期的套件：PRISMA 综述、同行评议、稿件修订、实证完整性的统计核查，以及由 Zotero/MCP 锚定、拒绝幻觉引用的参考文献。严谨性强；需要配置 Zotero+MCP                                               | `net`         |
+| [claude-scholar](https://github.com/Galaxy-Dawn/claude-scholar)                               |  6.2k |  47 | 面向 CS/AI 研究者的工作台，带一道以证据为门槛的 Claim Promotion Gate；独有自带的 PreToolUse 安全防护 hook                                                                        | `net` `hooks` |
+| [claude-scientific-writer](https://github.com/k-dense-ai/claude-scientific-writer)            |  2.7k |   — | 一个包含 27 个 skill 的科学写作 skill 集：文献综述、引用管理、同行评审、图表、海报、幻灯片以及稿件起草。是此处最受欢迎、覆盖面最广的一个，但样样通而无一精；且附带了一个未限定权限范围的 Bash                                         | `net`         |
+| [codex-paper-skills](https://github.com/moonlarry/codex-paper-skills)                         |   188 |   — | 面向 Codex/Claude 的论文套件（27 个 skill），覆盖写作链路、图表、实验与论点的一致性、引用审计、证明核查与反驳，并采用证据优先的 agent 协议。覆盖面很广；缺少 LICENSE 是它的主要短板                                      | `net`         |
+| [flonat-research](https://github.com/flonat/flonat-research)                                  |   159 |   — | 面向博士研究者的基础设施：50 个 skill，外加 agent、hook 与规则，用于参考文献校验、LaTeX 健康检查、实验与因果设计，以及可复现的项目搭建。端到端能力很强；附带 hook 和一个未限定范围的 Bash                                    | `net` `hooks` |
+| [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills)           |  3.9k |  37 | Google DeepMind 官方套件，把 agent 接入真实的生物数据——范围窄于结构生物学与基因组学，但权威                                                                                         | `net`         |
+| [mgmt-paper-skills](https://github.com/haonanalex/mgmt-paper-skills)                          |   138 |   — | 管理学研究工作台：从选题到评审的全流程，含 SPSS/Stata/Python 分析、因果方法（DiD/RDD/IV/SC/PSM）、质性编码与期刊图表规范（UTD24）。在经济/管理领域很深；偏向中文数据，需要一个统计 MCP                                 | `net`         |
+| [nature-skills](https://github.com/Yuan1z0825/nature-skills)                                  | 57.5k |   9 | 一个精炼的九 skill 套件，最强在 Nature 风格的行文与配图，最弱在作为数据工具集                                                                                                     | `net`         |
+| [open-scholar-skill](https://github.com/joshzyj/open-scholar-skill)                           |   211 |   — | 面向顶刊的社会科学论文套件：分析能力可产出可直接发表的回归表格/图（NHANES/IPUMS/GSS）、文献综合、因果设计、引用。端到端覆盖面广；非商业许可，且带一处自引导向                                                            | `net`         |
+| [papercash](https://github.com/jesseovo/papercash)                                            |   161 |   — | 面向中国学生、覆盖 8 个免费来源（S2、arXiv、Crossref、PubMed、CNKI、万方、百度/Google Scholar）的端到端论文工作流：检索、综述、润色、查重预检、降 AI 率、GB/T 7714 参考文献。覆盖广，但每个环节都偏浅                    | `net` `hooks` |
+| [posit-dev/skills](https://github.com/posit-dev/skills)                                       |   597 |   — | 出自 RStudio 团队的 Posit 官方 R / Quarto / tidyverse skill——当分析建立在 R 而非 Python 上时的首选                                                                     | —             |
+| [q-skills](https://github.com/tyrealq/q-skills)                                               |   110 |   — | 面向实证研究、含 12 个 skill 的学术工具箱：文献综述、R 与 Stata 分析、可复现研究脚手架、问卷设计、基金申请书写作、同行评议与参考文献。对定量社会科学很强；重广度而非深度                                                     | —             |
+| [research-agora](https://github.com/rpatrik96/research-agora)                                 |    21 |   — | 面向 ML 研究者的套件，覆盖文献检索、论文写作、引用核验、实验追踪、LaTeX 自动化、基准测试与同行评审。实验追踪与基准测试这一切入点是它的长处；覆盖面广也意味着各项深度只属中等                                                        | `net` `hooks` |
 | [researchclaw](https://github.com/alphalab-ustc/researchclaw)                                 |   136 |   — | 端到端的 OpenClaw 研究伴侣（六项能力，含 arXiv 检索、阅读、写作），无需 API key 并附带在线 demo，来自 USTC 的一个实验室。工作流覆盖面广；仓库里残留的 SKILL.md.bak 暗示其清理略显粗放                               | —             |
-| [scholar-kit](https://github.com/yy/scholar-kit)                                              |    39 |   — | 一套 12 个 skill 的学术工具箱：OpenAlex/arXiv 检索、DOI 转 BibTeX、引用核验、LaTeX 清理、arXiv 打包、投稿前检查、数学核验、稿件/图表点评。坦诚自己尚处早期阶段；并列出其数据外发情况                                | `net`         |
-| [scholaraio](https://github.com/zimoliao/scholaraio)                                          |   585 |   — | 模块化的一体式研究套件（47 个技能）：文献检索、引用管理、PDF 解析与写作支持，设计上可自由组合。是一套深度中等、尚算合理的通用骨架；注意它附带一个 SSH 备份功能和一个需要审查的 hook                                                 | `net` `hooks` |
-| [sciclaw](https://github.com/drpedapati/sciclaw)                                              |    89 |   — | 一套"结对科学家"式的研究套件（23 个 skill），封装在轻量的 Go runtime 中，注入生命周期 hook、稿件主干结构与运行日志，使每次会话都可复现、有记录、可引用                                                          | `net` `hooks` |
-| [scienceclaw](https://github.com/zaoqu-liu/scienceclaw)                                       |    60 |   — | 端到端研究套件（275 个 skill、9 个 agent、77 个数据库），覆盖文献检索到发表。单一仓库内野心勃勃、覆盖面极广，但质量参差，且附带一个聊天机器人通道、hook 与一个 tools 通配符，值得先行审查                                      | `net` `hooks` |
-| [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)              | 55.9k | 142 | 体量最大的计算科学套件——对生命科学实验室极深入，对人文学科几乎无用                                                                                                                 | `net`         |
-| [scientific-research-skills](https://github.com/jxtse/scientific-research-skills)             |    76 |   — | 方法学优先的 agent 研究技能：文献检索、三种深度的论文阅读、全文获取、related-work 综述、Zotero 管理与可发表配图生成。沉淀的是工作流经验，而非单薄的工具封装                                                        | `net`         |
-| [voidful/academic-skills](https://github.com/voidful/academic-skills)                         |   143 |   8 | 精简而主张鲜明、带 CS/ML 气质的研究生流水线，可在 Claude Code、Codex 与 Gemini 上运行                                                                                        | —             |
-| [xueshuzhi-skills](https://github.com/yipng05-max/-skills)                                    |   322 |   — | 覆盖面很广的中文学术套件：选题、研究设计、CNKI/外文文献检索与核验、主题编码、综述与学位论文撰写，外加一条 12 检查点的 TA 流水线来拼装 Word 初稿。重广度而非深度                                                          | `net`         |
+| [scholar-kit](https://github.com/yy/scholar-kit)                                              |    41 |   — | 一套 12 个 skill 的学术工具箱：OpenAlex/arXiv 检索、DOI 转 BibTeX、引用核验、LaTeX 清理、arXiv 打包、投稿前检查、数学核验、稿件/图表点评。坦诚自己尚处早期阶段；并列出其数据外发情况                                | `net`         |
+| [scholaraio](https://github.com/zimoliao/scholaraio)                                          |   592 |   — | 模块化的一体式研究套件（47 个技能）：文献检索、引用管理、PDF 解析与写作支持，设计上可自由组合。是一套深度中等、尚算合理的通用骨架；注意它附带一个 SSH 备份功能和一个需要审查的 hook                                                 | `net` `hooks` |
+| [sciclaw](https://github.com/drpedapati/sciclaw)                                              |    91 |   — | 一套"结对科学家"式的研究套件（23 个 skill），封装在轻量的 Go runtime 中，注入生命周期 hook、稿件主干结构与运行日志，使每次会话都可复现、有记录、可引用                                                          | `net` `hooks` |
+| [scienceclaw](https://github.com/zaoqu-liu/scienceclaw)                                       |    61 |   — | 端到端研究套件（275 个 skill、9 个 agent、77 个数据库），覆盖文献检索到发表。单一仓库内野心勃勃、覆盖面极广，但质量参差，且附带一个聊天机器人通道、hook 与一个 tools 通配符，值得先行审查                                      | `net` `hooks` |
+| [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)              | 60.9k | 142 | 体量最大的计算科学套件——对生命科学实验室极深入，对人文学科几乎无用                                                                                                                 | `net`         |
+| [scientific-research-skills](https://github.com/jxtse/scientific-research-skills)             |    81 |   — | 方法学优先的 agent 研究技能：文献检索、三种深度的论文阅读、全文获取、related-work 综述、Zotero 管理与可发表配图生成。沉淀的是工作流经验，而非单薄的工具封装                                                        | `net`         |
+| [voidful/academic-skills](https://github.com/voidful/academic-skills)                         |   154 |   8 | 精简而主张鲜明、带 CS/ML 气质的研究生流水线，可在 Claude Code、Codex 与 Gemini 上运行                                                                                        | —             |
+| [xueshuzhi-skills](https://github.com/yipng05-max/-skills)                                    |   345 |   — | 覆盖面很广的中文学术套件：选题、研究设计、CNKI/外文文献检索与核验、主题编码、综述与学位论文撰写，外加一条 12 检查点的 TA 流水线来拼装 Word 初稿。重广度而非深度                                                          | `net`         |
 
 ### 自主研究系统
 
@@ -440,7 +439,6 @@
 - `Suite` [medsci-skills](https://github.com/aperivue/medsci-skills) - 作者 [aperivue](https://github.com/aperivue) · `MIT` · `net`.<br>由一位临床研究型医师打造、含 59 个 skill 的医学研究套件：PubMed 检索、研究设计、IRB 方案、生物统计、对照 49 项 EQUATOR 报告规范核查、绘图与稿件撰写。覆盖广、偏临床；偏重放射与诊断准确性研究。
 - `Suite` [OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) - 作者 [FreedomIntelligence](https://github.com/FreedomIntelligence) · `No License` · `net`.<br>最大的开放医学研究 skill 库（数百个 skill）——覆盖很广，但体量巨大、无法逐一审查、且无许可证。
 - `Suite` [protein-design-skills](https://github.com/adaptyvbio/protein-design-skills) - 作者 [Adaptyv Bio](https://github.com/adaptyvbio) · `MIT`.<br>专精而深入的蛋白质设计，把 BoltzGen、Chai 与质控自动串成一条流水线；需要真实的算力后端。
-- `Suite` [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills) - 作者 [jaechang-hits](https://github.com/jaechang-hits) · `CC-BY-4.0`.<br>最大的开放生命科学 skill 库（199 个 skill），据称将 BixBench 成绩从 65% 提到 92%；风险低，但体量过大、无法完整审查。
 - `Suite` [skillfoundry](https://github.com/ma-compbio-lab/skillfoundry) - 作者 [ma-compbio-lab](https://github.com/ma-compbio-lab) · `Apache-2.0` · `net`.<br>面向计算生物学的学科包：260+ 个 skill 封装了标准的生物信息学工作流（用 DESeq2/Salmon 做 RNA-seq、GATK 变异检测、ChIP/ATAC-seq、单细胞 QC 与整合、空间转录组、MaxQuant 蛋白质组、IQ-TREE 系统发育……）。
 
 #### 物理、计算与数学科学
@@ -494,14 +492,14 @@
 | 检索与采集    |  2 |  21 |
 | 阅读与理解    |  2 |  23 |
 | 分析与可视化   |  2 |  23 |
-| 写作与润色    |  2 |  52 |
+| 写作与润色    |  2 |  51 |
 | 评审与发表    |  2 |  24 |
-| 套件、系统与生态 |  4 |  79 |
-| 合计       | 14 | 222 |
+| 套件、系统与生态 |  4 |  78 |
+| 合计       | 14 | 220 |
 
 ## 最近更新
 
-**avoid-ai-writing**, **awesome-gaussian-skills**, **claude-academic-research**, **flonat-research**, **clawbio**。（链接与描述见上方各生命周期分区。）
+**academic-research-skills**, **academic-writing-skills**, **avoid-ai-writing**, **awesome-gaussian-skills**, **clawbio**。（链接与描述见上方各生命周期分区。）
 
 ## 如何使用本列表
 
