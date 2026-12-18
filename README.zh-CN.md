@@ -16,7 +16,7 @@
 按技能在研究流程中的位置来组织；每个条目都标注许可证，以及它会做什么（联网、hook）。
 <br/>
 
-![Skills](https://img.shields.io/badge/skills-222-000?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-220-000?style=flat-square)
 ![Categories](https://img.shields.io/badge/categories-14-000?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026.12.18-000?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC0--1.0-000?style=flat-square)
@@ -116,7 +116,7 @@
 
 - `Suite` [dailypaper-skills](https://github.com/huangkiki/dailypaper-skills) - 作者 [huangkiki](https://github.com/huangkiki) · `Apache-2.0` · `net`.<br>由 Agent Skills 搭建的每日读论文流水线：arXiv 检索、PDF 解析、要点抽取、Zotero 同步，外加结构化笔记与每日摘要。整体连贯且受欢迎；文档以中文为主，非中日韩用户更多需依赖代码本身。
 - `Suite` [scholar-skill](https://github.com/eesjgong/scholar-skill) - 作者 [eesjgong](https://github.com/eesjgong) · `MIT` · `net`.<br>以 Obsidian 为中心的学术阅读套件：深读论文，并借助反思式提示将其链接进一个不断演进的个人知识库。如果你常驻 Obsidian，这是个不错的选择；它做的是阅读与整理，而非发现论文。
-- [benchmark-research-skill](https://github.com/eternalwavee/benchmark-research-skill) - 作者 [eternalwavee](https://github.com/eternalwavee) · `MIT` · `net`.<br>从论文中提取 benchmark、数据集、指标与 baseline，或调研哪些 benchmark 契合某个研究方向；优先用 arXiv 源、配 Obsidian 笔记。使用未加限定的 Bash(*) 白名单——shell 权限范围很宽。
+- [benchmark-research-skill](https://github.com/HengtaoWu/benchmark-research-skill) - 作者 [HengtaoWu](https://github.com/HengtaoWu) · `MIT` · `net`.<br>从论文中提取 benchmark、数据集、指标与 baseline，或调研哪些 benchmark 契合某个研究方向；优先用 arXiv 源、配 Obsidian 笔记。使用未加限定的 Bash(*) 白名单——shell 权限范围很宽。
 - `Plugin` [claude-paper](https://github.com/alaliqing/claude-paper) - 作者 [alaliqing](https://github.com/alaliqing) · `MIT` · `net` `hooks`.<br>一个论文研读 plugin，把 PDF 或 arXiv 链接变成学习环境：解析文本、自适应摘要/问答、可运行的代码示例，以及一个 KaTeX 网页阅读器。功能丰富但偏重（依赖 Node/Nuxt/poppler）；使用了未加限定的 Bash 白名单。
 - [deeppapernote](https://github.com/917dhj/deeppapernote) - 作者 [917dhj](https://github.com/917dhj) · `MIT` · `net`.<br>深读单篇论文，产出高质量、结构化的 Obsidian 风格研究笔记（论断、方法、要点），可在 Claude Code/Codex/Cursor 间通用。很适合搭建笔记库；一次只读一篇，不面向语料级规模。
 - [paper-analyst](https://github.com/flyer-li/paper-analyst) - 作者 [flyer-li](https://github.com/flyer-li) · `MIT`.<br>以五种深度模式分析论文（从快速浏览到带图表的汇报），配有防幻觉的来源标注，并针对论文类型做相应的方法提取。擅长结构化阅读/摘要；为单个 skill，自身不接入外部数据源。
@@ -133,7 +133,7 @@
 
 #### 论文翻译
 
-- [arxiv-paper-zh](https://github.com/zeya-labs/arxiv-paper-zh) - 作者 [zeya-labs](https://github.com/zeya-labs) · `MIT` · `net`.<br>将 arXiv 的 LaTeX 论文翻译成中文，并保留格式——公式、图表与引用——可从 arXiv ID 或本地源文件读取。这种保留格式的方式优于纯文本翻译；适用范围较窄（仅限 arXiv LaTeX、英译中）。
+- [arxiv-paper-zh](https://github.com/imAlpaCat/arxiv-paper-zh) - 作者 [imAlpaCat](https://github.com/imAlpaCat) · `MIT` · `net`.<br>将 arXiv 的 LaTeX 论文翻译成中文，并保留格式——公式、图表与引用——可从 arXiv ID 或本地源文件读取。这种保留格式的方式优于纯文本翻译；适用范围较窄（仅限 arXiv LaTeX、英译中）。
 
 #### 学习与衍生材料
 
@@ -227,7 +227,6 @@
 - `Suite` [paperorchestra](https://github.com/ar9av/paperorchestra) - 作者 [ar9av](https://github.com/ar9av) · `NOASSERTION` · `net`.<br>一个可移植的 skill 包，实现 Google 的 PaperOrchestra：把 agent 的实验日志转化为“想法+日志”输入，再经由提纲→写作→精修→绘图、配合 autorater 产出一篇 LaTeX 论文。最适合你已有实验数据的情形，而非以文献为起点。
 - `Suite` [paperspine](https://github.com/wubing2023/paperspine) - 作者 [wubing2023](https://github.com/wubing2023) · `MIT` · `net`.<br>十个技能的学术写作套件，覆盖文献发现、文献综合、论点构建、稿件修订、引用、配图、审稿回复与投稿。端到端覆盖扎实，中英双语；偏重编排。
 - [paper-orchestra-for-claude-code](https://github.com/sunjongos/paper-orchestra-for-claude-code) - 作者 [sunjongos](https://github.com/sunjongos) · `MIT` · `net`.<br>一条野心十足的 12-agent 韩英双语 SCI 论文流水线，但其 SKILL.md 充斥"超越一切"式夸大宣传——阅读时需多留个心眼。
-- [paper-writing-skill](https://github.com/snl-ucsb/paper-writing-skill) - 作者 [snl-ucsb](https://github.com/snl-ucsb) · `MIT`.<br>将某 systems 实验室久经实战的论文写作方法论（从头脑风暴到精炼压缩）编码成形，配有修辞策略模板与配图综合指南。在 CS/systems 类会议上最为见长；其鲜明的风格未必适用于所有领域。
 - [trivium](https://github.com/MetaQiu/Trivium) - 作者 [MetaQiu](https://github.com/MetaQiu) · `MIT` · `net`.<br>让 Claude、Codex、Gemini 三方共识起草每个段落，赌三模型认可的文字也能让 LLM 审稿人满意——需同时装好三个 CLI。
 
 #### LaTeX 与排版一体化写作
@@ -440,7 +439,6 @@
 - `Suite` [medsci-skills](https://github.com/aperivue/medsci-skills) - 作者 [aperivue](https://github.com/aperivue) · `MIT` · `net`.<br>由一位临床研究型医师打造、含 59 个 skill 的医学研究套件：PubMed 检索、研究设计、IRB 方案、生物统计、对照 49 项 EQUATOR 报告规范核查、绘图与稿件撰写。覆盖广、偏临床；偏重放射与诊断准确性研究。
 - `Suite` [OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) - 作者 [FreedomIntelligence](https://github.com/FreedomIntelligence) · `No License` · `net`.<br>最大的开放医学研究 skill 库（数百个 skill）——覆盖很广，但体量巨大、无法逐一审查、且无许可证。
 - `Suite` [protein-design-skills](https://github.com/adaptyvbio/protein-design-skills) - 作者 [Adaptyv Bio](https://github.com/adaptyvbio) · `MIT`.<br>专精而深入的蛋白质设计，把 BoltzGen、Chai 与质控自动串成一条流水线；需要真实的算力后端。
-- `Suite` [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills) - 作者 [jaechang-hits](https://github.com/jaechang-hits) · `CC-BY-4.0`.<br>最大的开放生命科学 skill 库（199 个 skill），据称将 BixBench 成绩从 65% 提到 92%；风险低，但体量过大、无法完整审查。
 - `Suite` [skillfoundry](https://github.com/ma-compbio-lab/skillfoundry) - 作者 [ma-compbio-lab](https://github.com/ma-compbio-lab) · `Apache-2.0` · `net`.<br>面向计算生物学的学科包：260+ 个 skill 封装了标准的生物信息学工作流（用 DESeq2/Salmon 做 RNA-seq、GATK 变异检测、ChIP/ATAC-seq、单细胞 QC 与整合、空间转录组、MaxQuant 蛋白质组、IQ-TREE 系统发育……）。
 
 #### 物理、计算与数学科学
@@ -494,10 +492,10 @@
 | 检索与采集    |  2 |  21 |
 | 阅读与理解    |  2 |  23 |
 | 分析与可视化   |  2 |  23 |
-| 写作与润色    |  2 |  52 |
+| 写作与润色    |  2 |  51 |
 | 评审与发表    |  2 |  24 |
-| 套件、系统与生态 |  4 |  79 |
-| 合计       | 14 | 222 |
+| 套件、系统与生态 |  4 |  78 |
+| 合计       | 14 | 220 |
 
 ## 最近更新
 

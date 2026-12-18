@@ -1,8 +1,8 @@
 name: benchmark-research-skill
 slug: benchmark-research-skill
-source_url: https://github.com/eternalwavee/benchmark-research-skill
-author: eternalwavee
-author_url: https://github.com/eternalwavee
+source_url: https://github.com/HengtaoWu/benchmark-research-skill
+author: HengtaoWu
+author_url: https://github.com/HengtaoWu
 license: MIT
 category: Reading, Summarization & Q&A
 lifecycle_stage: reading
@@ -15,6 +15,7 @@ description_zh: 从论文中提取 benchmark、数据集、指标与 baseline，
 security:
   makes_network_calls: true
   network_endpoints:
+  - api.github.com
   - arxiv.org
   - export.arxiv.org
   - huggingface.co

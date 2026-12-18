@@ -4,7 +4,7 @@ _comment: 'Backlog - academic skills discovered and reviewed but not (yet) liste
   static assessments from the completeness-round audit (2026-06-01), not final judgments - contest any entry via a re-review
   issue.'
 generated: '2026-06-01'
-count: 750
+count: 752
 entries:
 - repo: eseckel/ai-for-grant-writing
   url: https://github.com/eseckel/ai-for-grant-writing
@@ -4045,3 +4045,17 @@ entries:
     account still exists and lists no successor repo, so it was deleted or made private, not renamed). It was
     listed under Discipline-Specific Packs as a neuroscience and medical-imaging skill pack. Relist immediately
     if it comes back public.'
+- repo: snl-ucsb/paper-writing-skill
+  url: https://github.com/snl-ucsb/paper-writing-skill
+  stars: 248
+  held_for: >-
+    Delisted 2026-12-18 after repeated 404s since the November 30 link sweep (#38).
+    The lab's account is public, but the paper-writing repository has no redirect.
+    Relist when the repository is public again or the lab confirms a public successor.
+- repo: jaechang-hits/SciAgent-Skills
+  url: https://github.com/jaechang-hits/SciAgent-Skills
+  stars: 385
+  held_for: >-
+    Delisted 2026-12-18 after repeated 404s since the December 7 link sweep (#38).
+    The author's account is public, but the repository has no redirect.
+    Relist when the repository is public again or the author confirms a public successor.

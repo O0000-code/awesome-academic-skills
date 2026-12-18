@@ -16,7 +16,7 @@ A bilingual index of Claude and agent skills for academic work, from literature 
 Organized by where skills fit in the research lifecycle; each entry notes its license and what it runs (network, hooks).
 <br/>
 
-![Skills](https://img.shields.io/badge/skills-222-000?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-220-000?style=flat-square)
 ![Categories](https://img.shields.io/badge/categories-14-000?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026.12.18-000?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC0--1.0-000?style=flat-square)
@@ -116,7 +116,7 @@ Organized by where skills fit in the research lifecycle; each entry notes its li
 
 - `Suite` [dailypaper-skills](https://github.com/huangkiki/dailypaper-skills) - by [huangkiki](https://github.com/huangkiki) · `Apache-2.0` · `net`.<br>A daily paper-reading pipeline built from Agent Skills: arXiv search, PDF parsing, key-point extraction, Zotero sync, and structured notes plus a daily digest. Cohesive and popular; Chinese-first docs, so non-CJK users lean on the code.
 - `Suite` [scholar-skill](https://github.com/eesjgong/scholar-skill) - by [eesjgong](https://github.com/eesjgong) · `MIT` · `net`.<br>Obsidian-centric academic-reading suite: deep-reads papers and links them into an evolving personal knowledge base with reflection prompts. A strong pick for Obsidian users; it reads and organizes rather than discovering papers.
-- [benchmark-research-skill](https://github.com/eternalwavee/benchmark-research-skill) - by [eternalwavee](https://github.com/eternalwavee) · `MIT` · `net`.<br>Extracts benchmarks, datasets, metrics and baselines from a paper, or surveys what benchmarks fit a research direction; arXiv-source-first with Obsidian notes. Uses an unscoped Bash(*) allowlist — broad shell access.
+- [benchmark-research-skill](https://github.com/HengtaoWu/benchmark-research-skill) - by [HengtaoWu](https://github.com/HengtaoWu) · `MIT` · `net`.<br>Extracts benchmarks, datasets, metrics and baselines from a paper, or surveys what benchmarks fit a research direction; arXiv-source-first with Obsidian notes. Uses an unscoped Bash(*) allowlist — broad shell access.
 - `Plugin` [claude-paper](https://github.com/alaliqing/claude-paper) - by [alaliqing](https://github.com/alaliqing) · `MIT` · `net` `hooks`.<br>Paper-study plugin that turns a PDF or arXiv link into a learning environment: parsed text, adaptive summaries/Q&A, runnable code demos and a KaTeX web viewer. Rich but heavy (Node/Nuxt/poppler deps); uses an unscoped Bash allowlist.
 - [deeppapernote](https://github.com/917dhj/deeppapernote) - by [917dhj](https://github.com/917dhj) · `MIT` · `net`.<br>Deep-reads a single paper and produces high-quality, structured Obsidian-style research notes (claims, methods, takeaways) usable across Claude Code/Codex/Cursor. Great for building a notes vault; one-paper-at-a-time, not corpus-scale.
 - [paper-analyst](https://github.com/flyer-li/paper-analyst) - by [flyer-li](https://github.com/flyer-li) · `MIT`.<br>Analyzes a paper in five depth modes (quick to presentation-with-figures) with anti-hallucination source tagging and method extraction tuned to paper type. Good for structured reading/summaries; single-skill, no external data sources of its own.
@@ -133,7 +133,7 @@ Organized by where skills fit in the research lifecycle; each entry notes its li
 
 #### Paper translation
 
-- [arxiv-paper-zh](https://github.com/zeya-labs/arxiv-paper-zh) - by [zeya-labs](https://github.com/zeya-labs) · `MIT` · `net`.<br>Translates arXiv LaTeX papers into Chinese while preserving formatting (formulas, figures, citations), from an arXiv ID or local source. The format-preserving approach beats plain-text translation; scope is narrow (arXiv LaTeX, EN to zh).
+- [arxiv-paper-zh](https://github.com/imAlpaCat/arxiv-paper-zh) - by [imAlpaCat](https://github.com/imAlpaCat) · `MIT` · `net`.<br>Translates arXiv LaTeX papers into Chinese while preserving formatting (formulas, figures, citations), from an arXiv ID or local source. The format-preserving approach beats plain-text translation; scope is narrow (arXiv LaTeX, EN to zh).
 
 #### Study & derivative artifacts
 
@@ -227,7 +227,6 @@ Organized by where skills fit in the research lifecycle; each entry notes its li
 - `Suite` [paperorchestra](https://github.com/ar9av/paperorchestra) - by [ar9av](https://github.com/ar9av) · `NOASSERTION` · `net`.<br>Portable skill pack implementing Google's PaperOrchestra: turns agent experiment logs into idea+log inputs, then outline→writing→refinement→plotting with autoraters to a LaTeX paper. Best when experiments already exist, not literature-first.
 - `Suite` [paperspine](https://github.com/wubing2023/paperspine) - by [wubing2023](https://github.com/wubing2023) · `MIT` · `net`.<br>Ten-skill academic-writing suite covering discovery, literature synthesis, argument-building, manuscript revision, citations, figures, reviewer responses, and submission. Strong end-to-end coverage, bilingual EN/zh; orchestration-heavy.
 - [paper-orchestra-for-claude-code](https://github.com/sunjongos/paper-orchestra-for-claude-code) - by [sunjongos](https://github.com/sunjongos) · `MIT` · `net`.<br>An ambitious 12-agent Korean+English SCI-paper pipeline, but its SKILL.md leans on grand "surpasses everything" marketing — read warily.
-- [paper-writing-skill](https://github.com/snl-ucsb/paper-writing-skill) - by [snl-ucsb](https://github.com/snl-ucsb) · `MIT`.<br>Encodes one systems lab's battle-tested paper-writing methodology (brainstorm to compress) with rhetorical-move templates and a figure-synthesis guide. Strongest for CS/systems venues; opinionated voice may not transfer to every field.
 - [trivium](https://github.com/MetaQiu/Trivium) - by [MetaQiu](https://github.com/MetaQiu) · `MIT` · `net`.<br>Drafts each paragraph by Claude/Codex/Gemini consensus, betting three-model-approved text also satisfies LLM reviewers — needs all three CLIs.
 
 #### LaTeX & typesetting-integrated writing
@@ -440,7 +439,6 @@ Organized by where skills fit in the research lifecycle; each entry notes its li
 - `Suite` [medsci-skills](https://github.com/aperivue/medsci-skills) - by [aperivue](https://github.com/aperivue) · `MIT` · `net`.<br>A 59-skill medical-research suite from a physician-researcher: PubMed search, study design, IRB protocols, biostatistics, reporting checks against 49 EQUATOR guidelines, figures, manuscript drafting. Biased toward radiology and diagnostic accuracy.
 - `Suite` [OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) - by [FreedomIntelligence](https://github.com/FreedomIntelligence) · `No License` · `net`.<br>The largest open medical-research library (hundreds of skills) — broad coverage, but giant, unauditable and unlicensed.
 - `Suite` [protein-design-skills](https://github.com/adaptyvbio/protein-design-skills) - by [Adaptyv Bio](https://github.com/adaptyvbio) · `MIT`.<br>Narrow, deep protein design that auto-chains BoltzGen, Chai and QC into one pipeline; expects real compute backends.
-- `Suite` [SciAgent-Skills](https://github.com/jaechang-hits/SciAgent-Skills) - by [jaechang-hits](https://github.com/jaechang-hits) · `CC-BY-4.0`.<br>The largest open life-sciences library (199 skills), reporting a 65%-to-92% BixBench jump; low-risk but too large to fully audit.
 - `Suite` [skillfoundry](https://github.com/ma-compbio-lab/skillfoundry) - by [ma-compbio-lab](https://github.com/ma-compbio-lab) · `Apache-2.0` · `net`.<br>Computational-biology discipline pack: 260+ skills wrapping standard bioinformatics workflows (RNA-seq with DESeq2/Salmon, GATK variant calling, ChIP/ATAC-seq, single-cell QC and integration, spatial transcriptomics, MaxQuant proteomics).
 
 #### Physical, computational & mathematical sciences
@@ -494,10 +492,10 @@ Organized by where skills fit in the research lifecycle; each entry notes its li
 | Discover & Collect     |          2 |     21 |
 | Read & Understand      |          2 |     23 |
 | Analyze & Visualize    |          2 |     23 |
-| Write & Refine         |          2 |     52 |
+| Write & Refine         |          2 |     51 |
 | Review & Publish       |          2 |     24 |
-| Suites, Systems & Meta |          4 |     79 |
-| Total                  |         14 |    222 |
+| Suites, Systems & Meta |          4 |     78 |
+| Total                  |         14 |    220 |
 
 ## Recently updated
 
