@@ -1,0 +1,36 @@
+name: Agon
+slug: agon
+source_url: https://github.com/AutoResearch-Factory/Agon
+author: AutoResearch-Factory
+author_url: https://github.com/AutoResearch-Factory
+license: MIT
+category: Autonomous Research Systems
+subcategory: Fully autonomous auto-scientists
+lifecycle_stage: autonomous
+type: plugin
+description: Claude Code plugin for omnidisciplinary autonomous research. Runs 18 agent roles across 230.6 KiB of reusable loop prompts, covering literature reading, ideas, proposals, experiments, and audits. Works across 10+ fields with no code changes.
+description_zh: 基于 Prompt Economy 的全学科自动科研 Claude Code 插件。18 个角色仅用 230.6 KiB 提示词，覆盖文献阅读、立意、方案、实验与审计循环，在 10 余个学科运行无需改代码。
+security:
+  makes_network_calls: true
+  network_endpoints:
+    - api.semanticscholar.org (literature search)
+    - api.openalex.org (literature search)
+    - arxiv.org (PDF and e-print fetch)
+  has_hooks: true
+  requires_bypass_permissions: true
+  telemetry: false
+  auto_update: false
+  depends_3rdparty: false
+  allowed_tools_scoped: false
+homepage_url: https://haizhaoyang.github.io/research/autoresearch.html
+install: claude --plugin-dir /path/to/Agon --dangerously-skip-permissions --effort medium
+validate_claim: Run /deep-lit-tick or /idea-tick on a research topic and check that Agon executes the generation-review loop and writes structured artifacts into the workspace.
+lang:
+  - en
+  - zh
+tags:
+  - autonomous-research
+  - prompt-economy
+  - multi-agent
+  - claude-code-plugin
+  - omnidisciplinary
