@@ -63,8 +63,8 @@ security:
 validate_claim: Give the system a concrete research question and verify it returns
   a searched, cited, and drafted result whose sources actually exist.
 subcategory: Domain-bound autonomous systems
-stargazers_count: 167
-updated_at: '2026-12-17'
+stargazers_count: 168
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: null
