@@ -63,8 +63,8 @@ security:
   depends_3rdparty: false
   allowed_tools_scoped: true
 subcategory: De-AI & humanizing
-stargazers_count: 214
-updated_at: '2026-12-14'
+stargazers_count: 215
+updated_at: '2026-12-21'
 archived: false
 current_release:
   tag: unslop-v0.7.0

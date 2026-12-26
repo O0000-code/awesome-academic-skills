@@ -43,12 +43,12 @@ tags:
 - Imbad0202
 featured: false
 spotlight: false
-stargazers_count: 61084
-updated_at: '2026-12-18'
+stargazers_count: 61858
+updated_at: '2026-12-26'
 archived: false
 current_release:
-  tag: v3.24.6
-  published_at: '2026-12-13'
+  tag: v3.24.7
+  published_at: '2026-12-22'
 last_link_check: null
 last_security_scan: null
 subcategory: Full-lifecycle research backbones
