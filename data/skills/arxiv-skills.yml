@@ -26,8 +26,8 @@ security:
 validate_claim: Ask Claude to use this skill to find recent papers on a specific topic,
   then verify every returned title/DOI resolves to a real paper.
 subcategory: Multi-source discovery search
-stargazers_count: 50
-updated_at: '2026-10-15'
+stargazers_count: 52
+updated_at: '2026-12-24'
 archived: false
 current_release:
   tag: null

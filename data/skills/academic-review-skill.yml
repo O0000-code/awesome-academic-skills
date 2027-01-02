@@ -24,9 +24,9 @@ security:
 validate_claim: Ask Claude to use this skill to review a sample manuscript, then verify
   the critique is specific, accurate, and actionable.
 subcategory: Pre-submission review & rebuttal
-stargazers_count: 8
-updated_at: '2026-11-06'
+stargazers_count: 9
+updated_at: '2026-12-23'
 archived: false
 current_release:
-  tag: v0.21.1
-  published_at: '2026-11-06'
+  tag: v0.22.1
+  published_at: '2026-12-22'
