@@ -39,12 +39,12 @@ tags:
 - cross-agent
 featured: false
 spotlight: false
-stargazers_count: 204
-updated_at: '2026-09-05'
+stargazers_count: 943
+updated_at: '2027-01-02'
 archived: false
 current_release:
-  tag: v0.1.0
-  published_at: '2026-05-01'
+  tag: v0.3.0
+  published_at: '2026-12-27'
 last_link_check: null
 last_security_scan: null
 subcategory: Figure aesthetics & style systems

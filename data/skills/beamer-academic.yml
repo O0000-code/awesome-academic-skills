@@ -31,8 +31,8 @@ security:
 validate_claim: Ask Claude to use this skill to format a manuscript to a target template,
   then verify the output compiles/opens and matches the spec.
 subcategory: Slides & presentation decks
-stargazers_count: 359
-updated_at: '2026-08-17'
+stargazers_count: 366
+updated_at: '2026-12-31'
 archived: false
 current_release:
   tag: v1.3.0
